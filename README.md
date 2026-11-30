@@ -10,44 +10,59 @@ To Design the various parts of a mechanical component and assemble it using a bo
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
-
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1. Start the computer and open Autodesk Fusion 360 software. 
+2. Create a new design file by selecting File → New Design. 
+3. Select the required sketch plane (XY, XZ, or YZ) to begin 
+designing the mechanical component. 
+4. Use sketching tools such as Line, Circle, Rectangle, and Arc to 
+draw the required 2D profiles of the individual parts.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+<img width="511" height="242" alt="image" src="https://github.com/user-attachments/assets/06460fff-2d59-499f-b517-5a775ec708cd" />
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+5. Apply the necessary dimensions and geometric constraints to 
+ensure accurate design. 
+6. Convert the 2D sketches into 3D models using tools such as 
+Extrude, Revolve, Sweep, and Fillet.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+<img width="500" height="247" alt="image" src="https://github.com/user-attachments/assets/ee13629b-385f-4531-aee0-0b7929f4fc05" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+7. Design all the required mechanical parts separately and save 
+each component. 
+8. Create a new assembly design and insert all the individual 
+components into the assembly workspace. 
+9. Position the components in their respective locations using the 
+Move/Copy and Joint tools.
 
-## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="295" height="472" alt="image" src="https://github.com/user-attachments/assets/feed46cb-8f99-4eca-819b-e1b43eb777ce" />
+
+10. Apply appropriate joints to connect the components and ensure 
+proper alignment. 
+11. Complete the assembly by checking the position and fitting of all 
+the components using the bottom-up approach. 
+12. Open the Drawing workspace and select From Design to create 
+the technical drawing. 
+13. Generate the required orthographic views, such as Front View, 
+Top View, Side View, and Isometric View. 
+14. Adjust the scale, dimensions, and annotations wherever 
+necessary. 
+15. Save the final assembled model and export the orthographic 
+drawing in the required format
+
+<img width="295" height="540" alt="image" src="https://github.com/user-attachments/assets/fe2eca9b-3dab-4bcc-8d60-4f97a530a340" />
+
 
 ## OUTPUT:
 
+<img width="745" height="751" alt="image" src="https://github.com/user-attachments/assets/5ffa437d-2862-445f-a7ad-fde994b52dfa" />
+
+
+<img width="742" height="525" alt="image" src="https://github.com/user-attachments/assets/ec88a891-c228-4356-bcfc-6f02b3ea54c7" />
+
+
 ## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+
+Thus, the individual parts of the mechanical component were 
+designed, assembled using the bottom-up approach, and converted 
+into orthographic views successfully using Autodesk Fusion 360.
